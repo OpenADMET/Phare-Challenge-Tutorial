@@ -1,0 +1,24 @@
+name: oadmet_phare_tutorial
+channels:
+  - conda-forge
+dependencies:
+  # Versions pinned to match the challenge backend, which produces the leaderboard
+  - python=3.12
+  - numpy=2.5.1
+  - pandas=2.3.3
+  - scipy=1.18.0
+  - scikit-learn=1.9.0
+  # -base avoids the pyside6/Qt6 GUI stack, which isn't needed for these notebooks
+  - matplotlib-base
+  - seaborn
+  - jupyterlab
+  - lightgbm
+  - tqdm
+  - fsspec
+  - datasets
+  - loguru
+  - pyarrow
+  - pip
+  - pip:
+      - git+https://github.com/PatWalters/useful_rdkit_utils.git@master
+      - rdkit==2026.3.5
